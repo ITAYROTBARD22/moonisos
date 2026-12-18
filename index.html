@@ -6,7 +6,7 @@
 <title>Moonisos: האץ את המחשב שלך</title>
 <meta name="claude:search" content="Landing page for Moonisos, a free Windows PC booster app in Hebrew. It shows the app's glowing BOOST screen, lists features like RAM boost, junk cleanup, startup apps, live performance monitor and ping test, answers common questions and offers a download button. Dark navy page with electric blue glow, like a gaming utility or PC optimizer site.">
 <meta name="description" content="Moonisos: אפליקציה חינמית ל-Windows שמשחררת זיכרון, מנקה קבצים מיותרים, מנהלת אפליקציות הפעלה ומודדת Ping. בלחיצה אחת.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-7FNYFaZtW3Gyw3HVatjsq/q1iBJmBRfeaql+DKxUpiU='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -118,6 +118,7 @@ details p{margin:0;padding:0 22px 20px;color:var(--mute)}
 .final p{color:var(--mute);margin:0 auto 28px;max-width:46ch}
 footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mute);font-size:14px}
 footer .in{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+.flinks{display:flex;gap:18px;flex-wrap:wrap}.flinks a{color:var(--mute);text-decoration:underline;text-underline-offset:3px}.flinks a:hover{color:var(--ink)}
 @keyframes pulse{50%{box-shadow:0 0 80px #3fa0ffdd,inset 0 -10px 30px #06205f}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media(max-width:900px){.links{display:none}.f.big{grid-column:auto;grid-template-columns:1fr}.safe .in{grid-template-columns:1fr}.steps,.req{grid-template-columns:1fr 1fr}.moon{width:90px;height:90px;left:4%;top:30px}}
@@ -133,7 +134,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;al
 
 <main id="top">
 <div class="hero"><div class="stars"></div><div class="moon" aria-hidden="true"></div><div class="in">
-  <span class="tag"><i></i>גרסה 2.1 · עכשיו עם מרכז אבטחה</span>
+  <span class="tag"><i></i>גרסה 2.2 · מרכז אבטחה והגנה משופרת</span>
   <h1>המחשב שלך, <span>מהיר ומוגן</span> בלחיצה אחת</h1>
   <p class="lead">Moonisos משחררת זיכרון, מנקה קבצים מיותרים, בודקת שהמחשב מוגן מוירוסים ופורצים, ושומרת על הפרטיות שלך. הכל במקום אחד, בעברית.</p>
   <div class="ctas">
@@ -211,7 +212,7 @@ footer .in{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;al
   <h2>ודא שהקובץ אמיתי</h2>
   <p class="sec-lead">כל גרסה מתפרסמת עם טביעת אצבע (SHA-256). אם הקוד במחשב שלך זהה לקוד כאן, הקובץ הגיע בדיוק כמו שפורסם ואף אחד לא שינה אותו בדרך.</p>
   <div class="verify">
-    <div><span>טביעת האצבע של Moonisos 2.1</span><code id="hash" dir="ltr">43E0BE817EC2A865FC0C2B6470779528C269DA2EEC460689EA35AF2113AC9EE5</code><button class="ghost" id="cph" type="button">העתק</button></div>
+    <div><span>טביעת האצבע של Moonisos 2.2</span><code id="hash" dir="ltr">B6387B91F02B84E052BBA4F2E02C3993D8BEB7CC679B015677C712BE630EAEEA</code><button class="ghost" id="cph" type="button">העתק</button></div>
     <div><span>איך בודקים: בתיקיית ההורדות, לחיצה ימנית > פתח בטרמינל, והקלד:</span><code dir="ltr">Get-FileHash .\Moonisos.exe</code></div>
   </div>
 </div></section>
@@ -230,14 +231,16 @@ footer .in{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;al
 <section class="final"><div class="in">
   <h2>מוכן למחשב מהיר יותר?</h2>
   <p>הורדה אחת, לחיצה אחת. חינם לגמרי.</p>
-  <a class="dl" href="https://github.com/ITAYROTBARD22/moonisos/releases/latest/download/Moonisos.exe" data-dl><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>הורד את Moonisos 2.1</a>
+  <a class="dl" href="https://github.com/ITAYROTBARD22/moonisos/releases/latest/download/Moonisos.exe" data-dl><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>הורד את Moonisos 2.2</a>
   <p class="meta">Windows 10 / 11 · 69MB</p>
 </div></section>
 </main>
 
-<footer><div class="in"><a class="logo" href="#top" style="font-size:18px"><b style="width:28px;height:28px">M</b>Moonisos</a><span>Moonisos 2.1 · אפליקציה חינמית ל-Windows</span></div></footer>
+<footer><div class="in"><a class="logo" href="#top" style="font-size:18px"><b style="width:28px;height:28px">M</b>Moonisos</a><span>Moonisos 2.2 · אפליקציה חינמית ל-Windows</span><nav class="flinks" aria-label="מידע משפטי"><a href="privacy.html">מדיניות פרטיות</a><a href="terms.html">תנאי שימוש</a><a href="https://github.com/ITAYROTBARD22/moonisos/security/advisories/new">דיווח על בעיית אבטחה</a></nav></div></footer>
 
 <script>
+// Anti-clickjacking: this site never runs inside another site's frame.
+if(top!==self){document.documentElement.style.display='none';try{top.location.replace(location.href)}catch(e){}}
 {
 const ic={
  bolt:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',pulse:'<path d="M3 12h4l3-8 4 16 3-8h4"/>',rocket:'<path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2M9 13l2 2M14 4c3-1 6-1 6-1s0 3-1 6l-7 7-5-5z"/>',

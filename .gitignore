@@ -1,0 +1,12 @@
+# Never commit secrets or local build output
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+*.snk
+secrets.*
+bin/
+obj/
+*.exe
