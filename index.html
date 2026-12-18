@@ -6,6 +6,8 @@
 <title>Moonisos: האץ את המחשב שלך</title>
 <meta name="claude:search" content="Landing page for Moonisos, a free Windows PC booster app in Hebrew. It shows the app's glowing BOOST screen, lists features like RAM boost, junk cleanup, startup apps, live performance monitor and ping test, answers common questions and offers a download button. Dark navy page with electric blue glow, like a gaming utility or PC optimizer site.">
 <meta name="description" content="Moonisos: אפליקציה חינמית ל-Windows שמשחררת זיכרון, מנקה קבצים מיותרים, מנהלת אפליקציות הפעלה ומודדת Ping. בלחיצה אחת.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#050a17;--deep:#081128;--line:#1a2b4d;--ink:#eaf1ff;--mute:#8ea2c8;--blue:#2f7bff;--glow:#4aa8ff;--ok:#3ee08f}
@@ -96,6 +98,20 @@ details[open] summary::after{content:"−"}
 details p{margin:0;padding:0 22px 20px;color:var(--mute)}
 .faq{max-width:820px}
 
+.secsec{background:linear-gradient(180deg,var(--bg),#071330 40%,var(--bg))}
+.secgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.seclist{border:1px solid #1f3a6c;border-radius:18px;background:linear-gradient(180deg,#0c1a36,#081128);padding:8px 22px;box-shadow:0 0 50px #2f7bff22}
+.seclist div{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid #12203d}
+.seclist div:last-child{border:0}
+.seclist em{font-style:normal;font-size:13px;padding:3px 10px;border-radius:99px;color:var(--ok);border:1px solid #3ee08f55;white-space:nowrap}
+.secside{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.secside .f{padding:20px}.secside h3{font-size:18px}
+.verify{display:grid;gap:12px}
+.verify div{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;border:1px solid var(--line);border-radius:14px;background:#0b1530;padding:16px 18px}
+.verify span{color:var(--mute);flex-basis:100%;font-size:15px}
+.verify code{font:15px/1.4 Consolas,monospace;color:#bfe0ff;overflow-wrap:anywhere;flex:1}
+.verify .ghost{min-height:40px;padding:6px 16px}
+@media(max-width:900px){.secgrid,.secside{grid-template-columns:1fr}}
 .final{text-align:center;position:relative;overflow:hidden}
 .final::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 300px at 50% 60%,#1d4fb855,transparent 70%);pointer-events:none}
 .final .in{position:relative}
@@ -111,15 +127,15 @@ footer .in{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;al
 <body>
 <header class="top"><div class="in">
   <a class="logo" href="#top"><b>M</b>Moonisos</a>
-  <nav class="links" aria-label="ניווט"><a href="#features">יכולות</a><a href="#how">איך זה עובד</a><a href="#safe">בטיחות</a><a href="#faq">שאלות</a></nav>
+  <nav class="links" aria-label="ניווט"><a href="#features">יכולות</a><a href="#how">איך זה עובד</a><a href="#security">אבטחה</a><a href="#safe">בטיחות</a><a href="#faq">שאלות</a></nav>
   <a class="dl" href="https://github.com/ITAYROTBARD22/moonisos/releases/latest/download/Moonisos.exe" data-dl>הורדה חינם</a>
 </div></header>
 
 <main id="top">
 <div class="hero"><div class="stars"></div><div class="moon" aria-hidden="true"></div><div class="in">
-  <span class="tag"><i></i>גרסה 2.0 · חינם ל-Windows</span>
-  <h1>המחשב שלך, <span>מהיר יותר</span> בלחיצה אחת</h1>
-  <p class="lead">Moonisos משחררת זיכרון, מנקה קבצים מיותרים, מכבה אפליקציות שמאטות את ההדלקה ומודדת Ping. הכל במקום אחד, בעברית.</p>
+  <span class="tag"><i></i>גרסה 2.1 · עכשיו עם מרכז אבטחה</span>
+  <h1>המחשב שלך, <span>מהיר ומוגן</span> בלחיצה אחת</h1>
+  <p class="lead">Moonisos משחררת זיכרון, מנקה קבצים מיותרים, בודקת שהמחשב מוגן מוירוסים ופורצים, ושומרת על הפרטיות שלך. הכל במקום אחד, בעברית.</p>
   <div class="ctas">
     <a class="dl" href="https://github.com/ITAYROTBARD22/moonisos/releases/latest/download/Moonisos.exe" data-dl><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>הורד ל-Windows</a>
     <a class="ghost" href="#features">מה היא עושה?</a>
@@ -129,8 +145,8 @@ footer .in{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;al
 </div></div>
 
 <div class="strip"><div class="in">
-  <div><b>8</b><span>כלים באפליקציה אחת</span></div>
-  <div><b>1 קליק</b><span>לבוסט מלא</span></div>
+  <div><b>10</b><span>כלים באפליקציה אחת</span></div>
+  <div><b>11</b><span>בדיקות אבטחה</span></div>
   <div><b>100%</b><span>רץ אצלך במחשב</span></div>
   <div><b>₪0</b><span>חינם, בלי פרסומות</span></div>
 </div></div>
@@ -140,6 +156,21 @@ footer .in{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;al
   <h2>כל מה שהמחשב צריך כדי לרוץ חלק</h2>
   <p class="sec-lead">כל כלי עושה פעולה אמיתית ב-Windows ומראה לך בדיוק מה השתנה. בלי מספרים מומצאים.</p>
   <div class="feat" id="fl"></div>
+</div></section>
+
+<section id="security" class="secsec"><div class="in">
+  <div class="kicker">חדש ב-2.1</div>
+  <h2>מרכז אבטחה מלא</h2>
+  <p class="sec-lead">Moonisos בודקת כל שכבת הגנה של Windows, אומרת לך בדיוק מה פתוח לסיכון, ומובילה אותך לתיקון. בלי להחליף את האנטי-וירוס שלך: היא עובדת יחד עם Microsoft Defender.</p>
+  <div class="secgrid">
+    <div class="seclist" id="sl"></div>
+    <div class="secside">
+      <div class="f"><div class="ic"><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z'/><path d='m9 12 2 2 4-4'/></svg></div><h3>סריקת וירוסים בלחיצה</h3><p>סריקה מהירה ועדכון הגדרות וירוסים עם Microsoft Defender, מתוך האפליקציה.</p></div>
+      <div class="f"><div class="ic"><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M9 12l2 2 4-4'/><rect x='4' y='3' width='16' height='18' rx='2'/></svg></div><h3>בדיקת חתימה דיגיטלית</h3><p>כל תוכנה שעולה עם Windows נבדקת: חתומה על ידי היצרן, או לא מוכרת.</p></div>
+      <div class="f"><div class="ic"><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z'/><circle cx='12' cy='12' r='3'/></svg></div><h3>ניקוי פרטיות</h3><p>לוח ההעתקה, קבצים אחרונים, היסטוריית חיפוש ומטמון DNS. בלחיצה.</p></div>
+      <div class="f"><div class="ic"><svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><circle cx='8' cy='15' r='4'/><path d='m11 12 9-9M17 6l3 3M15 8l2 2'/></svg></div><h3>מחולל סיסמאות</h3><p>סיסמאות חזקות ואקראיות שנוצרות במחשב שלך ולא נשמרות בשום מקום.</p></div>
+    </div>
+  </div>
 </div></section>
 
 <section id="how" style="padding-top:0"><div class="in">
@@ -159,6 +190,8 @@ footer .in{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;al
     <li><div><b>אפשר להחזיר הכל</b><span>תוכנית החשמל חוזרת בלחיצה, ואפליקציות הפעלה רק נכבות ולא נמחקות.</span></div></li>
     <li><div><b>תהליכי מערכת נעולים</b><span>אי אפשר לסגור בטעות תהליך ש-Windows צריכה.</span></div></li>
     <li><div><b>בלי איסוף מידע</b><span>הכל רץ במחשב שלך. אין חשבון, אין שליחת נתונים.</span></div></li>
+    <li><div><b>האפליקציה עצמה נעולה</b><span>החלון מציג רק את Moonisos, חוסם כל אתר חיצוני, ולא מבקש מצלמה, מיקרופון או מיקום.</span></div></li>
+    <li><div><b>לא מחלישה את ההגנה</b><span>Moonisos אף פעם לא מכבה אנטי-וירוס, חומת אש או UAC. היא רק בודקת ומראה איך לתקן.</span></div></li>
   </ul>
 </div></section>
 
@@ -173,11 +206,22 @@ footer .in{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;al
   </div>
 </div></section>
 
+<section id="verify" style="padding-top:0"><div class="in">
+  <div class="kicker">הורדה בטוחה</div>
+  <h2>ודא שהקובץ אמיתי</h2>
+  <p class="sec-lead">כל גרסה מתפרסמת עם טביעת אצבע (SHA-256). אם הקוד במחשב שלך זהה לקוד כאן, הקובץ הגיע בדיוק כמו שפורסם ואף אחד לא שינה אותו בדרך.</p>
+  <div class="verify">
+    <div><span>טביעת האצבע של Moonisos 2.1</span><code id="hash" dir="ltr">43E0BE817EC2A865FC0C2B6470779528C269DA2EEC460689EA35AF2113AC9EE5</code><button class="ghost" id="cph" type="button">העתק</button></div>
+    <div><span>איך בודקים: בתיקיית ההורדות, לחיצה ימנית > פתח בטרמינל, והקלד:</span><code dir="ltr">Get-FileHash .\Moonisos.exe</code></div>
+  </div>
+</div></section>
+
 <section id="faq" style="padding-top:0"><div class="in faq">
   <div class="kicker">שאלות נפוצות</div>
   <h2>שאלות ותשובות</h2>
   <details><summary>Windows אומר "Windows protected your PC". זה בסדר?</summary><p>כן. Windows מציג את ההודעה הזו לכל אפליקציה חדשה בלי חתימה דיגיטלית בתשלום. לחץ "More info" ואז "Run anyway". זה קורה רק בפעם הראשונה.</p></details>
   <details><summary>Moonisos באמת משפרת ביצועים?</summary><p>היא עושה פעולות אמיתיות: משחררת זיכרון שתהליכים תופסים, מוחקת קבצים זמניים ומטמון, מנקה DNS ומאפשרת לכבות אפליקציות שעולות עם Windows. השיפור תלוי במחשב. במחשב עמוס הוא מורגש מאוד, ובמחשב נקי פחות.</p></details>
+  <details><summary>Moonisos היא אנטי-וירוס?</summary><p>לא, וזה בכוונה. Windows כבר מגיע עם אנטי-וירוס מצוין, Microsoft Defender. Moonisos בודקת שהוא ושאר ההגנות פועלים, מריצה איתו סריקות ומראה לך מה לתקן. כך אין שני אנטי-וירוסים שמתנגשים ומאטים את המחשב.</p></details>
   <details><summary>היא יכולה למחוק לי קבצים חשובים?</summary><p>לא. היא מנקה רק תיקיות זמניות ומטמון של דפדפנים, וגם זה רק אחרי אישור. קבצים גדולים שלך היא רק מראה, ואת ההחלטה מה למחוק היא משאירה לך.</p></details>
   <details><summary>צריך להתקין משהו?</summary><p>לא. זה קובץ אחד שפשוט פותחים. היא משתמשת ברכיב Microsoft Edge WebView2 שכבר קיים ב-Windows 11 וב-Windows 10 מעודכן. אם הוא חסר, Moonisos תציע להוריד אותו מ-Microsoft.</p></details>
   <details><summary>איך מסירים אותה?</summary><p>מוחקים את הקובץ. אם הפעלת "הפעלה עם Windows", כבה את זה קודם בהגדרות של האפליקציה.</p></details>
@@ -186,12 +230,12 @@ footer .in{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;al
 <section class="final"><div class="in">
   <h2>מוכן למחשב מהיר יותר?</h2>
   <p>הורדה אחת, לחיצה אחת. חינם לגמרי.</p>
-  <a class="dl" href="https://github.com/ITAYROTBARD22/moonisos/releases/latest/download/Moonisos.exe" data-dl><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>הורד את Moonisos 2.0</a>
+  <a class="dl" href="https://github.com/ITAYROTBARD22/moonisos/releases/latest/download/Moonisos.exe" data-dl><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 20h16"/></svg>הורד את Moonisos 2.1</a>
   <p class="meta">Windows 10 / 11 · 69MB</p>
 </div></section>
 </main>
 
-<footer><div class="in"><a class="logo" href="#top" style="font-size:18px"><b style="width:28px;height:28px">M</b>Moonisos</a><span>Moonisos 2.0 · אפליקציה חינמית ל-Windows</span></div></footer>
+<footer><div class="in"><a class="logo" href="#top" style="font-size:18px"><b style="width:28px;height:28px">M</b>Moonisos</a><span>Moonisos 2.1 · אפליקציה חינמית ל-Windows</span></div></footer>
 
 <script>
 {
@@ -210,6 +254,9 @@ const F=[
  ['wifi','בדיקת Ping','זמן תגובה, ג\'יטר ואיבוד חבילות לשרתים מובילים, עם ציון לגיימינג.'],
  ['chip','דרייברים','כל הדרייברים החשובים עם גרסה ותאריך, וסימון של אלה שהתיישנו.'],
  ['moon','רצה ליד השעון','בוסט מהיר בלחיצה ימנית על האייקון, בלי לפתוח את האפליקציה.']];
+const SEC=['אנטי-וירוס פעיל','הגנה בזמן אמת','הגדרות וירוסים עדכניות','הגנה מפני שינויים','חומת אש בכל הרשתות','בקרת חשבון משתמש (UAC)','Secure Boot','שולחן עבודה מרוחק','אבטחת רשת Wi-Fi','קובץ hosts','עדכוני אבטחה ממתינים'];
+document.getElementById('sl').innerHTML=SEC.map(t=>`<div><b>${t}</b><em>נבדק</em></div>`).join('');
+document.getElementById('cph').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(document.getElementById('hash').textContent);e.target.textContent='הועתק ✓'}catch{getSelection().selectAllChildren(document.getElementById('hash'))}});
 // Preview inside Claude: downloads are blocked there, so explain instead of a dead button.
 if(window.claude||/claude(usercontent)?\.(ai|com)$/.test(location.hostname)){
   for(const a of document.querySelectorAll('[data-dl]'))a.addEventListener('click',e=>{e.preventDefault();
